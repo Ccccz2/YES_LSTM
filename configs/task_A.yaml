@@ -1,0 +1,17 @@
+name: TaskA
+
+feature_cols:
+  - "钻速(mm/s)"
+  - "角速度(1/s)"
+  - "推力(kN)"
+  - "扭矩(N·m)"
+  - "岩石可钻性指数"
+
+target_cols:
+  - "单轴抗压强度(MPa)"
+
+cv:
+  type: "KFold"        # 或 GroupKFold
+  n_splits: 5
+
+group_col: "单轴抗压强度(MPa)"

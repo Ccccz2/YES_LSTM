@@ -1,0 +1,11 @@
+seed: 42
+seq_len: 1   # 对齐 NOT_LSTM
+
+model:
+  hidden_size: 32
+  dropout: 0.1
+  lr: 0.001
+
+train:
+  epochs: 300
+  batch_size: 16
